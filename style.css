@@ -17,7 +17,8 @@
 
 body {
   margin: 0;
-  background: var(--blue) url("images/dungeon-map.png") center top / clamp(900px, 100%, 1600px) auto no-repeat;
+  --map-width: clamp(900px, 100vw, 2000px);
+  background: var(--blue) url("images/dungeon-map.png") center calc(var(--map-width) * -0.19) / var(--map-width) auto no-repeat;
   color: var(--ink);
   font-family: var(--body);
   font-size: 19px;
